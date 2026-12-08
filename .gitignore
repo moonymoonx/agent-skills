@@ -8,3 +8,8 @@ node_modules/
 evals/results/
 evals/plugin/results/
 __pycache__/
+
+# Skill packs fetched at session start (not committed)
+.agents/skills/
+.agents/.skill-packs-stamp
+skills-lock.json
